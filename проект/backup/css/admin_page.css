@@ -1,0 +1,252 @@
+/* Общий стиль */
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1c1f2e, #2d3446);
+    color: #ecf0f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+/* Анимация снега */
+.snow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.snowflake {
+    position: absolute;
+    top: -10px;
+    background: #fff;
+    border-radius: 50%;
+    opacity: 0.8;
+    pointer-events: none;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) translateX(0);
+    }
+    100% {
+        transform: translateY(100vh) translateX(calc(100vw - 50%));
+    }
+}
+
+/* Контейнер */
+.admin-container {
+    max-width: 900px;
+    width: 100%;
+    background: rgba(44, 62, 80, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+/* Заголовок */
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #ecf0f1;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Кнопка выхода */
+.logout-btn {
+    background: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+    float: right;
+}
+
+.logout-btn:hover {
+    background: #c0392b;
+    transform: translateY(-2px);
+}
+
+/* Таблица */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+}
+
+table th, table td {
+    padding: 15px;
+    font-size: 16px;
+    color: #ecf0f1;
+}
+
+table th {
+    background: rgba(255, 255, 255, 0.1);
+    font-weight: bold;
+}
+
+table tr:nth-child(odd) {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+table tr:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Кнопки действий */
+button {
+    background: #3498db;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+button:hover {
+    background: #2980b9;
+    transform: scale(1.05);
+}
+
+/* Поля формы */
+form {
+    margin-top: 30px;
+    text-align: left;
+}
+
+form label {
+    font-size: 16px;
+    color: #bdc3c7;
+    display: block;
+    margin-bottom: 5px;
+}
+
+form input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #34495e;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #ecf0f1;
+    background: rgba(255, 255, 255, 0.05);
+    transition: border-color 0.3s ease;
+}
+
+form input:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+/* Стилизованный выпадающий список */
+.custom-select select {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #34495e;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #dfdfdf;
+    cursor: pointer;
+    -webkit-appearance: none; /* Убираем стандартный стиль браузера */
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'%3E%3Cpath fill='%23333' d='M2 0L0 2h4z'/%3E%3C/svg%3E"); /* Стрелка */
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 12px;
+}
+
+/* При наведении */
+.custom-select select:hover {
+    border-color: #3498db;
+    outline: none;
+}
+
+/* Опции */
+.custom-select select option {
+    color: #000; /* Черный текст */
+    background-color: #fff; /* Белый фон */
+}
+
+/* Фокус */
+.custom-select select:focus {
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    border-color: #007bff;
+}
+
+/* Кнопка создания пользователя */
+form .create-btn {
+    width: 100%;
+    background: #2ecc71;
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+form .create-btn:hover {
+    background: #27ae60;
+    transform: scale(1.05);
+}
+
+/* Дополнительные стили */
+table td button {
+    margin: 5px 0;
+}
+
+h2 {
+    font-size: 24px;
+    color: #ecf0f1;
+    margin-bottom: 10px;
+}
+
+.edit-btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(135deg, #3498db, #2980b9); /* Градиентный фон */
+    color: #ecf0f1;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.edit-btn:hover {
+    background: linear-gradient(135deg, #2980b9, #1f648e); /* Более насыщенный градиент при наведении */
+    transform: scale(1.05);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.3);
+}
+
+.edit-btn:active {
+    transform: scale(1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}

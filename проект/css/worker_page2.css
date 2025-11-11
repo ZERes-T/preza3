@@ -1,0 +1,609 @@
+/* 🌙 Общий стиль */
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    background: linear-gradient(135deg, #1a1e2b, #2b3345);
+    color: #ecf0f1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+.page-layout {
+    display: flex;
+    width: 95vw;
+    height: 95vh;
+    margin-top: 2vh;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+}
+
+.queue-panel {
+    width: 330px;
+    background: #f9f9f9;
+    border-radius: 18px 0 0 18px;
+    padding: 20px;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.15);
+    height: 100%;
+    overflow-y: auto;
+    flex-shrink: 0;
+    transition: all 0.3s ease-in-out;
+}
+
+.queue-panel h2 {
+    text-align: center;
+    margin-bottom: 12px;
+    color: #333;
+    font-size: 21px;
+}
+
+.queue-select {
+    margin-bottom: 12px;
+    width: 100%;
+    padding: 6px 10px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+}
+
+.queue-select:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 6px rgba(52, 152, 219, 0.5);
+}
+
+.worker-container {
+    flex: 1;
+    min-width: 360px;
+    max-width: 100%;
+    background: rgba(44, 62, 80, 0.9);
+    padding: 30px;
+    border-radius: 0 18px 18px 0;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    overflow-y: auto;
+    height: 100%;
+    transition: all 0.3s ease-in-out;
+}
+
+.worker-container h1,
+.worker-container h2 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #fff;
+    font-weight: 600;
+}
+
+.right-panel {
+    width: 300px;
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: -2px 0 12px rgba(0, 0, 0, 0.15);
+    height: 100vh;
+    overflow-y: auto;
+    flex-shrink: 0;
+}
+
+.right-panel h2 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.stat-block {
+    background: #ecf0f1;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #333;
+}
+
+.stat-block p {
+    margin: 5px 0;
+}
+
+.activity-log h3 {
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #2c3e50;
+}
+
+.activity-log ul {
+    list-style-type: none;
+    padding: 0;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.activity-log li {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+button {
+    border: none;
+    padding: 12px 20px;
+    font-size: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.04);
+    opacity: 0.95;
+}
+
+/* остальные стили (header, button, modal и т.д.) можно оставить без изменений */
+
+/* 🔹 Верхняя панель */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+/* 🎯 Текущая очередь */
+.selected-queue {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ecf0f1;
+}
+
+/* 🔘 Кнопка выбора очереди */
+.select-queue-btn {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.select-queue-btn:hover {
+    background: linear-gradient(135deg, #2980b9, #1f648e);
+    transform: scale(1.08);
+}
+
+/* 🚪 Кнопка выхода */
+.logout-btn {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+    background: linear-gradient(135deg, #c0392b, #a62a1e);
+    transform: scale(1.08);
+}
+
+/* ℹ️ Статус работника */
+.status {
+    font-size: 18px;
+    font-weight: bold;
+    color: #f39c12;
+    margin-top: 10px;
+}
+
+/* 🔔 Предупреждение о бездействии */
+.warning {
+    background: #e74c3c;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    margin: 15px 0;
+    animation: blink 1s infinite alternate;
+}
+
+/* ⚡ Анимация мигания */
+@keyframes blink {
+    0% { opacity: 1; }
+    100% { opacity: 0.5; }
+}
+
+/* 📢 Блок вызванного клиента */
+.current-client {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease-in-out;
+}
+
+.current-client h2 {
+    font-size: 22px;
+    color: #ecf0f1;
+}
+
+.current-client .client-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* 🔹 Вызванный посетитель */
+.visitor-info {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    padding: 25px;
+    border-radius: 12px;
+    margin: 20px 0;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease-in-out;
+}
+
+.visitor-number {
+    font-size: 50px;
+    font-weight: bold;
+    color: #3498db;
+}
+
+.visitor-name {
+    font-size: 20px;
+    margin-top: 10px;
+    color: #bdc3c7;
+}
+
+/* 🎛 Действия */
+.queue-actions {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* 🔘 Кнопки */
+button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+/* 🟢 Кнопка вызова клиента */
+.next-btn {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    border: none;
+}
+
+.next-btn:hover {
+    background: linear-gradient(135deg, #0056b3, #003d80);
+    transform: scale(1.08);
+}
+
+/* ➕ Кнопка добавления и удаления клиента */
+.add-btn, .remove-btn {
+    background: #f5f5f5;
+    color: #333;
+    border: 1px solid #ddd;
+}
+
+.add-btn:hover, .remove-btn:hover {
+    background: #e0e0e0;
+    transform: scale(1.05);
+}
+
+/* 📤 Кнопка "Вернуть в очередь" */
+.return-btn {
+    background: linear-gradient(135deg, #f1c40f, #d4ac0d);
+    color: black;
+}
+
+.return-btn:hover {
+    background: linear-gradient(135deg, #d4ac0d, #a67c00);
+    transform: scale(1.05);
+}
+
+/* 🔄 Кнопка "Переместить в другую очередь" */
+.move-btn {
+    background: linear-gradient(135deg, #8e44ad, #732d91);
+    color: white;
+}
+
+.move-btn:hover {
+    background: linear-gradient(135deg, #732d91, #5a1f74);
+    transform: scale(1.05);
+}
+
+/* 🔵 Состояния работников */
+.status-working {
+    color: #2ecc71;
+}
+
+.status-break {
+    color: #f1c40f;
+}
+
+.status-offline {
+    color: #e74c3c;
+}
+
+/* 🕶️ Анимация затемнения экрана в перерыве */
+.break-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.break-overlay.active {
+    display: flex;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* 🎭 Модальные окна */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000; /* Убедись, что окно выше других элементов */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+    /* text-align: center; */
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.modal-content {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    width: 400px;
+    color: #ecf0f1;
+}
+
+.modal-content h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.modal-content select {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    border: 1px solid #34495e;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    cursor: pointer;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    position: relative;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 12px 1px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #34495e;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    font-size: 21px;
+    cursor: pointer;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    position: relative;
+}
+
+.modal-content button {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+form select {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    border: 1px solid #34495e;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    cursor: pointer;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    position: relative;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.select-queue {
+    background: black;
+}
+
+form select:hover,
+form select:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+    outline: none;
+}
+
+.modal-content button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+/* ✅ Кнопка добавления */
+.add-client-btn {
+    background: linear-gradient(135deg, #27ae60, #2ecc71);
+    color: white;
+}
+
+.add-client-btn:hover {
+    background: linear-gradient(135deg, #2ecc71, #1e8449);
+    transform: scale(1.05);
+}
+
+/* ❌ Кнопка удаления */
+.remove-client-btn {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    color: white;
+    display: none; 
+}
+
+.remove-client-btn:hover {
+    background: linear-gradient(135deg, #c0392b, #a62a1e);
+    transform: scale(1.05);
+}
+
+/* ❌ Кнопка закрытия */
+.close-modal {
+    background: #34495e;
+    color: white;
+    margin-top: 10px;
+}
+
+.close-modal:hover {
+    background: #2c3e50;
+    transform: scale(1.05);
+}
+
+/* 🔹 Таблица очереди */
+.queue-panel {
+    width: 600px;
+    margin-right: 10px;
+}
+
+/* ✅ Шире панель справа и отступ */
+.right-panel {
+    width: 320px;
+    margin-left: 10px;
+    background: rgb(196, 196, 196);
+    backdrop-filter: blur(8px);
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 0 20px 20px 0;
+}
+
+/* ✅ Центр: немного паддингов */
+.worker-container {
+    padding-left: 35px;
+    padding-right: 35px;
+}
+
+/* 🔹 Обёртка панели очереди */
+.queue-panel {
+    width: 550px;
+    overflow-x: auto; /* Добавит скролл, если таблица не влезает */
+}
+
+/* ✅ Таблица очереди */
+.queue-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background-color: #919191;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 🟣 Заголовок */
+.queue-table thead {
+    background: #5a5a5a;
+}
+
+/* ✅ Ячейки */
+.queue-table th,
+.queue-table td {
+    padding: 12px;
+    font-size: 14px;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ✅ Фиксированные ширины колонок */
+.queue-table th:nth-child(1),
+.queue-table td:nth-child(1) {
+    width: 80px; /* 🔢 Номер */
+}
+
+.queue-table th:nth-child(2),
+.queue-table td:nth-child(2) {
+    width: 180px; /* 👤 ФИО */
+    text-align: left;
+}
+
+.queue-table th:nth-child(3),
+.queue-table td:nth-child(3) {
+    width: 160px; /* ☎ Телефон */
+}
+
+.queue-table th:nth-child(4),
+.queue-table td:nth-child(4) {
+    width: 170px; /* 🎯 Действие */
+    text-align: center;
+}
+
+/* ✅ Кнопки внутри действий */
+.queue-table .call-btn,
+.queue-table .move-btn {
+    display: block;
+    width: 100%;
+    margin: 4px 0;
+    padding: 6px 10px;
+    font-size: 13px;
+    white-space: nowrap;
+    text-align: center;
+}

@@ -1,0 +1,1940 @@
+INFO:aiogram.event:Update id=675810153 is not handled. Duration 5 ms by bot id=7650915723
+ERROR:aiogram.event:Cause exception while process update id=675810153 by bot id=7650915723
+OperationalError: (1054, "Unknown column 'created_at' in 'SELECT'")
+Traceback (most recent call last):
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/var/www/html/bot/bot.py", line 145, in my_queue
+    data = await get_user_info(message.chat.id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/www/html/bot/bot.py", line 76, in get_user_info
+    cursor.execute("""
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/cursors.py", line 153, in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/cursors.py", line 322, in _query
+    conn.query(q)
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/connections.py", line 558, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/connections.py", line 822, in _read_query_result
+    result.read()
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/connections.py", line 1200, in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/connections.py", line 772, in _read_packet
+    packet.raise_for_error()
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/protocol.py", line 221, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/err.py", line 143, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.OperationalError: (1054, "Unknown column 'created_at' in 'SELECT'")
+INFO:aiogram.event:Update id=675810154 is not handled. Duration 6 ms by bot id=7650915723
+ERROR:aiogram.event:Cause exception while process update id=675810154 by bot id=7650915723
+OperationalError: (1054, "Unknown column 'created_at' in 'SELECT'")
+Traceback (most recent call last):
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/dispatcher.py", line 309, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/dispatcher.py", line 158, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/middlewares/error.py", line 25, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/middlewares/user_context.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/fsm/middleware.py", line 41, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/dispatcher.py", line 276, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/router.py", line 128, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/router.py", line 123, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/router.py", line 148, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/event/telegram.py", line 121, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/aiogram/dispatcher/event/handler.py", line 43, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "/var/www/html/bot/bot.py", line 197, in refresh_status
+    await my_queue(message)
+  File "/var/www/html/bot/bot.py", line 145, in my_queue
+    data = await get_user_info(message.chat.id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/www/html/bot/bot.py", line 76, in get_user_info
+    cursor.execute("""
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/cursors.py", line 153, in execute
+    result = self._query(query)
+             ^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/cursors.py", line 322, in _query
+    conn.query(q)
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/connections.py", line 558, in query
+    self._affected_rows = self._read_query_result(unbuffered=unbuffered)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/connections.py", line 822, in _read_query_result
+    result.read()
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/connections.py", line 1200, in read
+    first_packet = self.connection._read_packet()
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/connections.py", line 772, in _read_packet
+    packet.raise_for_error()
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/protocol.py", line 221, in raise_for_error
+    err.raise_mysql_exception(self._data)
+  File "/home/deff/.local/lib/python3.11/site-packages/pymysql/err.py", line 143, in raise_mysql_exception
+    raise errorclass(errno, errval)
+pymysql.err.OperationalError: (1054, "Unknown column 'created_at' in 'SELECT'")
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:root:✅ Уведомление отправлено: 5085027848
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Найдено клиентов: 1
+[DEBUG] Первый клиент: {'id': 8, 'full_code': 'А001', 'telegram_id': '5085027848', 'status': 'notified', 'office': '113'}
+DEBUG type = <class 'dict'>
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Найдено клиентов: 1
+[DEBUG] Первый клиент: {'id': 8, 'full_code': 'А001', 'telegram_id': '5085027848', 'status': 'notified', 'office': '113'}
+DEBUG type = <class 'dict'>
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Найдено клиентов: 1
+[DEBUG] Первый клиент: {'id': 8, 'full_code': 'А001', 'telegram_id': '5085027848', 'status': 'notified', 'office': '113'}
+DEBUG type = <class 'dict'>
+[DEBUG] Найдено клиентов: 1
+[DEBUG] Первый клиент: {'id': 8, 'full_code': 'А001', 'telegram_id': '5085027848', 'status': 'returned', 'office': 'Не указан'}
+DEBUG type = <class 'dict'>
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Найдено клиентов: 1
+[DEBUG] Первый клиент: {'id': 8, 'full_code': 'А001', 'telegram_id': '5085027848', 'status': 'notified', 'office': '113'}
+DEBUG type = <class 'dict'>
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Найдено клиентов: 1
+[DEBUG] Первый клиент: {'id': 8, 'full_code': 'А001', 'telegram_id': '5085027848', 'status': 'returned', 'office': 'Не указан'}
+DEBUG type = <class 'dict'>
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Найдено клиентов: 1
+[DEBUG] Первый клиент: {'id': 8, 'full_code': 'А001', 'telegram_id': '5085027848', 'status': 'notified', 'office': '113'}
+DEBUG type = <class 'dict'>
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомленияWARNING:aiogram.dispatcher:Received SIGTERM signal
+INFO:aiogram.dispatcher:Polling stopped for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:aiogram.dispatcher:Polling stopped
+
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+INFO:aiogram.dispatcher:Start polling
+INFO:aiogram.dispatcher:Run polling for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+WARNING:aiogram.dispatcher:Received SIGTERM signal
+INFO:aiogram.dispatcher:Polling stopped for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:aiogram.dispatcher:Polling stopped
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Найдено клиентов: 1
+[DEBUG] Первый клиент: {'id': 8, 'full_code': 'А001', 'telegram_id': '5085027848', 'status': 'returned', 'office': 'Не указан'}
+DEBUG type = <class 'dict'>
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+INFO:aiogram.dispatcher:Start polling
+INFO:aiogram.dispatcher:Run polling for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+WARNING:aiogram.dispatcher:Received SIGTERM signal
+INFO:aiogram.dispatcher:Polling stopped for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:aiogram.dispatcher:Polling stopped
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+[DEBUG] Нет клиентов для уведомления
+INFO:aiogram.dispatcher:Start polling
+INFO:aiogram.dispatcher:Run polling for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+WARNING:aiogram.dispatcher:Received SIGTERM signal
+INFO:aiogram.dispatcher:Polling stopped for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:aiogram.dispatcher:Polling stopped
+INFO:aiogram.dispatcher:Start polling
+INFO:aiogram.dispatcher:Run polling for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:root:✅ Уведомление отправлено: 5085027848
+ERROR:root:Ошибка подключения к БД: (2003, "Can't connect to MySQL server on '127.0.0.1' ([Errno 111] Connection refused)")
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:aiogram.event:Update id=675810155 is handled. Duration 217 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:aiogram.event:Update id=675810156 is handled. Duration 204 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810157 is handled. Duration 135 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810158 is handled. Duration 237 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810159 is handled. Duration 206 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810160 is handled. Duration 220 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810161 is handled. Duration 201 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810162 is handled. Duration 122 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810163 is handled. Duration 194 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1044216028
+INFO:aiogram.event:Update id=675810164 is handled. Duration 217 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810165 is handled. Duration 184 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810166 is handled. Duration 241 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810167 is handled. Duration 318 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810168 is handled. Duration 306 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810169 is handled. Duration 195 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:aiogram.event:Update id=675810170 is handled. Duration 187 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:aiogram.event:Update id=675810171 is handled. Duration 82 ms by bot id=7650915723
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+WARNING:aiogram.dispatcher:Received SIGTERM signal
+INFO:aiogram.dispatcher:Polling stopped for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:aiogram.dispatcher:Polling stopped
+INFO:aiogram.dispatcher:Start polling
+INFO:aiogram.dispatcher:Run polling for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:aiogram.event:Update id=675810175 is handled. Duration 260 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810172 is handled. Duration 264 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810173 is handled. Duration 278 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810174 is handled. Duration 297 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810176 is not handled. Duration 4 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810177 is not handled. Duration 4 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810178 is handled. Duration 74 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810179 is handled. Duration 237 ms by bot id=7650915723
+WARNING:aiogram.dispatcher:Received SIGTERM signal
+INFO:aiogram.dispatcher:Polling stopped for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:aiogram.dispatcher:Polling stopped
+INFO:aiogram.dispatcher:Start polling
+INFO:aiogram.dispatcher:Run polling for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:aiogram.event:Update id=675810180 is handled. Duration 124 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810181 is handled. Duration 231 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:root:✅ Уведомление отправлено: 5085027848
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.336952 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.412729 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.305891 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.434304 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.344463 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.258431 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.192252 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.347091 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.345269 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.306664 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.324390 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.266988 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.383961 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.394636 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.233728 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.295283 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.381418 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.235371 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.176573 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.359877 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.433552 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.394450 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.389783 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.221742 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.212907 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.218786 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.434879 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.040986 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.323324 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.200912 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.238818 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.091364 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.250723 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.285105 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.070241 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.441522 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.275089 seconds and try again... (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.904412 seconds and try again... (tryings = 2, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 3, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.353733 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.236864 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.436950 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.273031 seconds and try again... (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.623211 seconds and try again... (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 2.105301 seconds and try again... (tryings = 3, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 4, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 1.278662 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+WARNING:aiogram.dispatcher:Received SIGTERM signal
+INFO:aiogram.dispatcher:Polling stopped for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:aiogram.dispatcher:Polling stopped
+INFO:aiogram.dispatcher:Start polling
+INFO:aiogram.dispatcher:Run polling for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:aiogram.event:Update id=675810192 is not handled. Duration 69 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810195 is not handled. Duration 61 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810184 is handled. Duration 245 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810182 is handled. Duration 257 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810190 is handled. Duration 240 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810187 is handled. Duration 278 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810183 is handled. Duration 286 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810185 is handled. Duration 282 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810196 is handled. Duration 271 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810194 is handled. Duration 295 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810193 is handled. Duration 317 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810191 is handled. Duration 344 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810188 is handled. Duration 371 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810186 is handled. Duration 396 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810189 is handled. Duration 420 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5085027848
+INFO:aiogram.event:Update id=675810197 is handled. Duration 263 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810198 is handled. Duration 184 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1044216028
+INFO:root:✅ Уведомление отправлено: 1044216028
+INFO:root:✅ Уведомление отправлено: 1044216028
+INFO:root:✅ Уведомление отправлено: 1044216028
+INFO:root:✅ Уведомление отправлено: 1044216028
+INFO:root:✅ Уведомление отправлено: 1044216028
+INFO:root:✅ Уведомление отправлено: 1044216028
+INFO:aiogram.event:Update id=675810199 is handled. Duration 77 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1044216028
+INFO:root:✅ Уведомление отправлено: 1044216028
+INFO:root:✅ Уведомление отправлено: 1044216028
+INFO:root:✅ Уведомление отправлено: 1044216028
+INFO:root:✅ Уведомление отправлено: 1044216028
+INFO:root:✅ Уведомление отправлено: 785054011
+INFO:root:✅ Уведомление отправлено: 785054011
+INFO:root:✅ Уведомление отправлено: 785054011
+INFO:root:✅ Уведомление отправлено: 785054011
+INFO:root:✅ Уведомление отправлено: 785054011
+INFO:aiogram.event:Update id=675810200 is handled. Duration 274 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5179183113
+INFO:aiogram.event:Update id=675810201 is handled. Duration 247 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5179183113
+INFO:root:✅ Уведомление отправлено: 5179183113
+INFO:root:✅ Уведомление отправлено: 5179183113
+INFO:aiogram.event:Update id=675810202 is handled. Duration 298 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 7234388276
+INFO:aiogram.event:Update id=675810203 is handled. Duration 296 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810204 is handled. Duration 198 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810205 is handled. Duration 202 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1703889175
+INFO:aiogram.event:Update id=675810206 is handled. Duration 199 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1087506482
+INFO:aiogram.event:Update id=675810207 is handled. Duration 174 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1156805751
+INFO:root:✅ Уведомление отправлено: 1087506482
+INFO:aiogram.event:Update id=675810208 is handled. Duration 194 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810209 is handled. Duration 82 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810210 is handled. Duration 75 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810211 is not handled. Duration 3 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 965824873
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 965824873
+INFO:root:✅ Уведомление отправлено: 965824873
+INFO:aiogram.event:Update id=675810212 is handled. Duration 181 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 2112572794
+INFO:aiogram.event:Update id=675810213 is handled. Duration 264 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810214 is handled. Duration 210 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810215 is handled. Duration 205 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810216 is handled. Duration 190 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810217 is handled. Duration 197 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810218 is handled. Duration 312 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810219 is handled. Duration 164 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810220 is handled. Duration 195 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 8195746514
+INFO:root:✅ Уведомление отправлено: 8195746514
+INFO:aiogram.event:Update id=675810221 is handled. Duration 321 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 908949957
+INFO:aiogram.event:Update id=675810222 is handled. Duration 206 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810223 is not handled. Duration 3 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1536784594
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1536784594
+INFO:root:✅ Уведомление отправлено: 1536784594
+INFO:aiogram.event:Update id=675810224 is handled. Duration 202 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810225 is handled. Duration 223 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810226 is handled. Duration 204 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 391968180
+INFO:aiogram.event:Update id=675810227 is handled. Duration 184 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 834927417
+INFO:aiogram.event:Update id=675810228 is handled. Duration 228 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810229 is handled. Duration 189 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 391968180
+INFO:aiogram.event:Update id=675810230 is handled. Duration 219 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810231 is handled. Duration 140 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810232 is handled. Duration 176 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 7907198180
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+WARNING:aiogram.dispatcher:Sleep for 1.474748 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramRetryAfter: Telegram server says - Flood control exceeded on method 'GetUpdates'. Retry in 5 seconds.
+Original description: Too Many Requests: retry after 5
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramRetryAfter: Telegram server says - Flood control exceeded on method 'GetUpdates'. Retry in 5 seconds.
+Original description: Too Many Requests: retry after 5
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+WARNING:aiogram.dispatcher:Sleep for 1.214878 seconds and try again... (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramRetryAfter: Telegram server says - Flood control exceeded on method 'GetUpdates'. Retry in 5 seconds.
+Original description: Too Many Requests: retry after 5
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+WARNING:aiogram.dispatcher:Sleep for 1.571352 seconds and try again... (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramRetryAfter: Telegram server says - Flood control exceeded on method 'GetUpdates'. Retry in 5 seconds.
+Original description: Too Many Requests: retry after 5
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+WARNING:aiogram.dispatcher:Sleep for 2.002144 seconds and try again... (tryings = 3, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 2.562368 seconds and try again... (tryings = 4, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 5, bot id = 7650915723)
+INFO:aiogram.event:Update id=675810233 is handled. Duration 198 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810234 is handled. Duration 187 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810235 is handled. Duration 245 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810236 is handled. Duration 186 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1472505216
+INFO:root:✅ Уведомление отправлено: 5535551413
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+WARNING:aiogram.dispatcher:Sleep for 1.183559 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+INFO:aiogram.event:Update id=675810237 is handled. Duration 222 ms by bot id=7650915723
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1071123777
+INFO:root:✅ Уведомление отправлено: 1071123777
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1145008314
+INFO:aiogram.event:Update id=675810238 is handled. Duration 187 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1145008314
+INFO:root:✅ Уведомление отправлено: 1145008314
+INFO:aiogram.event:Update id=675810239 is handled. Duration 231 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1810414502
+INFO:aiogram.event:Update id=675810240 is handled. Duration 168 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:root:✅ Уведомление отправлено: 5085027848
+INFO:aiogram.event:Update id=675810241 is handled. Duration 1093 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810242 is handled. Duration 196 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810243 is handled. Duration 237 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 6029268563
+INFO:aiogram.event:Update id=675810244 is handled. Duration 187 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 6001641513
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+INFO:aiogram.event:Update id=675810245 is handled. Duration 205 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5266078351
+INFO:aiogram.event:Update id=675810246 is handled. Duration 249 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810247 is handled. Duration 72 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810248 is handled. Duration 248 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5881633612
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 2089003607
+WARNING:root:❌ Не удалось уведомить 102: Telegram server says - Forbidden: bot was blocked by the user
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+INFO:aiogram.event:Update id=675810249 is handled. Duration 212 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 854195178
+INFO:aiogram.event:Update id=675810250 is handled. Duration 91 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 264766958
+INFO:root:✅ Уведомление отправлено: 854195178
+INFO:aiogram.event:Update id=675810251 is handled. Duration 204 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 854195178
+INFO:root:✅ Уведомление отправлено: 854195178
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 885989284
+INFO:aiogram.event:Update id=675810252 is handled. Duration 303 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 885989284
+INFO:root:✅ Уведомление отправлено: 885989284
+INFO:aiogram.event:Update id=675810253 is handled. Duration 274 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 8011821084
+INFO:aiogram.event:Update id=675810254 is handled. Duration 190 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1928703421
+INFO:aiogram.event:Update id=675810255 is handled. Duration 176 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810256 is handled. Duration 189 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1928703421
+INFO:root:✅ Уведомление отправлено: 1598680293
+INFO:root:✅ Уведомление отправлено: 1598680293
+INFO:root:✅ Уведомление отправлено: 1928703421
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1598680293
+INFO:aiogram.event:Update id=675810257 is handled. Duration 82 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810258 is handled. Duration 73 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810259 is handled. Duration 195 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 463622157
+INFO:aiogram.event:Update id=675810260 is handled. Duration 177 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 463622157
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 918141374
+INFO:root:✅ Уведомление отправлено: 918141374
+INFO:aiogram.event:Update id=675810261 is handled. Duration 233 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810262 is handled. Duration 175 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5184501064
+INFO:root:✅ Уведомление отправлено: 918141374
+INFO:root:✅ Уведомление отправлено: 918141374
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+INFO:aiogram.event:Update id=675810263 is handled. Duration 174 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810264 is handled. Duration 189 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810265 is handled. Duration 222 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5871806788
+INFO:aiogram.event:Update id=675810266 is handled. Duration 184 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810267 is handled. Duration 210 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810268 is handled. Duration 184 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810269 is handled. Duration 172 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 94302267
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1191631746
+INFO:aiogram.event:Update id=675810270 is handled. Duration 188 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810271 is handled. Duration 248 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810272 is handled. Duration 253 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 2131129854
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5529806805
+INFO:aiogram.event:Update id=675810273 is handled. Duration 286 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 2131129854
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+WARNING:aiogram.dispatcher:Sleep for 1.307566 seconds and try again... (tryings = 1, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+INFO:aiogram.event:Update id=675810274 is handled. Duration 211 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 880429470
+INFO:root:✅ Уведомление отправлено: 880429470
+INFO:aiogram.event:Update id=675810275 is handled. Duration 74 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810276 is handled. Duration 212 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810277 is handled. Duration 237 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810278 is handled. Duration 255 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810279 is handled. Duration 267 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810280 is handled. Duration 288 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810281 is handled. Duration 89 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810282 is handled. Duration 72 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810283 is handled. Duration 72 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810284 is handled. Duration 74 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810285 is handled. Duration 74 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810286 is handled. Duration 68 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1073344566
+INFO:aiogram.event:Update id=675810287 is handled. Duration 169 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810288 is handled. Duration 221 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1083123847
+INFO:aiogram.event:Update id=675810289 is handled. Duration 207 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1030995792
+INFO:aiogram.event:Update id=675810290 is handled. Duration 163 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810291 is handled. Duration 174 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1734227958
+INFO:aiogram.event:Update id=675810292 is handled. Duration 167 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 447748937
+INFO:root:✅ Уведомление отправлено: 1734227958
+INFO:root:✅ Уведомление отправлено: 1734227958
+INFO:aiogram.event:Update id=675810293 is handled. Duration 265 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810294 is handled. Duration 203 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810295 is handled. Duration 177 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810296 is handled. Duration 285 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 654296887
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 6029268563
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5149837512
+INFO:aiogram.event:Update id=675810297 is handled. Duration 199 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 986642219
+INFO:aiogram.event:Update id=675810298 is handled. Duration 207 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810299 is handled. Duration 72 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810300 is handled. Duration 70 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810301 is handled. Duration 145 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810302 is handled. Duration 153 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810303 is handled. Duration 208 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5149837512
+INFO:root:✅ Уведомление отправлено: 5149837512
+INFO:root:✅ Уведомление отправлено: 661061169
+INFO:root:✅ Уведомление отправлено: 661061169
+INFO:aiogram.event:Update id=675810304 is handled. Duration 197 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 661061169
+INFO:root:✅ Уведомление отправлено: 5149837512
+INFO:root:✅ Уведомление отправлено: 5149837512
+INFO:aiogram.event:Update id=675810305 is handled. Duration 263 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1480327850
+INFO:aiogram.event:Update id=675810306 is handled. Duration 172 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810307 is handled. Duration 258 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810308 is handled. Duration 221 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810309 is handled. Duration 181 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1480327850
+INFO:aiogram.event:Update id=675810310 is handled. Duration 317 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 2107994735
+INFO:aiogram.event:Update id=675810311 is handled. Duration 220 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810312 is handled. Duration 238 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 2107994735
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 6466796750
+INFO:root:✅ Уведомление отправлено: 2107994735
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+INFO:aiogram.event:Update id=675810313 is handled. Duration 236 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1651036369
+INFO:aiogram.event:Update id=675810314 is handled. Duration 242 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5149875587
+INFO:aiogram.event:Update id=675810315 is handled. Duration 189 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1286306450
+INFO:aiogram.event:Update id=675810316 is handled. Duration 221 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 84481817
+INFO:aiogram.event:Update id=675810317 is handled. Duration 321 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1696179986
+INFO:aiogram.event:Update id=675810318 is handled. Duration 248 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810319 is handled. Duration 84 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810320 is handled. Duration 83 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810321 is handled. Duration 101 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810322 is not handled. Duration 3 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810323 is handled. Duration 213 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810324 is handled. Duration 91 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810325 is handled. Duration 302 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810326 is handled. Duration 246 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 2041705389
+INFO:aiogram.event:Update id=675810327 is handled. Duration 234 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810328 is handled. Duration 261 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5042799695
+INFO:aiogram.event:Update id=675810329 is handled. Duration 312 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 483655190
+INFO:root:✅ Уведомление отправлено: 483655190
+INFO:aiogram.event:Update id=675810330 is handled. Duration 218 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810331 is handled. Duration 193 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 950755705
+INFO:root:✅ Уведомление отправлено: 483655190
+INFO:aiogram.event:Update id=675810332 is not handled. Duration 3 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1136562746
+INFO:root:✅ Уведомление отправлено: 1136562746
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1136562746
+INFO:root:✅ Уведомление отправлено: 1136562746
+WARNING:aiogram.dispatcher:Received SIGTERM signal
+INFO:aiogram.dispatcher:Polling stopped for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:aiogram.dispatcher:Polling stopped
+Traceback (most recent call last):
+  File "/var/www/html/bot/bot.py", line 3, in <module>
+    import pymysql
+ModuleNotFoundError: No module named 'pymysql'
+Traceback (most recent call last):
+  File "/var/www/html/bot/bot.py", line 22, in <module>
+    bot = Bot(token=TOKEN, parse_mode="HTML")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/var/www/html/bot/venv/lib/python3.11/site-packages/aiogram/client/bot.py", line 294, in __init__
+    raise TypeError(
+TypeError: Passing `parse_mode`, `disable_web_page_preview` or `protect_content` to Bot initializer is not supported anymore. These arguments have been removed in 3.7.0 version. Use `default=DefaultBotProperties(parse_mode='HTML')` argument instead.
+INFO:aiogram.dispatcher:Start polling
+INFO:aiogram.dispatcher:Run polling for bot @TapQueueBot id=7650915723 - 'Уведомления'
+WARNING:aiogram.dispatcher:Received SIGINT signal
+INFO:aiogram.dispatcher:Polling stopped for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:aiogram.dispatcher:Polling stopped
+INFO:aiogram.dispatcher:Start polling
+INFO:aiogram.dispatcher:Run polling for bot @TapQueueBot id=7650915723 - 'Уведомления'
+WARNING:aiogram.dispatcher:Received SIGTERM signal
+INFO:aiogram.dispatcher:Polling stopped for bot @TapQueueBot id=7650915723 - 'Уведомления'
+WARNING:aiogram.dispatcher:Received SIGTERM signal
+INFO:aiogram.dispatcher:Polling stopped
+INFO:aiogram.dispatcher:Start polling
+INFO:aiogram.dispatcher:Run polling for bot @TapQueueBot id=7650915723 - 'Уведомления'
+INFO:aiogram.event:Update id=675810365 is handled. Duration 169 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 449557624
+INFO:aiogram.event:Update id=675810366 is handled. Duration 73 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5687084056
+INFO:aiogram.event:Update id=675810367 is handled. Duration 249 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810368 is handled. Duration 166 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810369 is handled. Duration 187 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810370 is handled. Duration 328 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 330539051
+INFO:aiogram.event:Update id=675810371 is handled. Duration 122 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810372 is handled. Duration 73 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810373 is handled. Duration 75 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810374 is handled. Duration 72 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 712952858
+INFO:aiogram.event:Update id=675810375 is handled. Duration 76 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1098340973
+INFO:aiogram.event:Update id=675810376 is handled. Duration 212 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810377 is not handled. Duration 3 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1453445186
+INFO:aiogram.event:Update id=675810378 is handled. Duration 96 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810379 is not handled. Duration 3 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810380 is handled. Duration 79 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810381 is handled. Duration 73 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 613672913
+INFO:aiogram.event:Update id=675810382 is handled. Duration 163 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810383 is handled. Duration 70 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810384 is handled. Duration 75 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810385 is handled. Duration 70 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810386 is handled. Duration 162 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810387 is handled. Duration 79 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810388 is handled. Duration 73 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810389 is handled. Duration 71 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5149875587
+INFO:root:✅ Уведомление отправлено: 5149875587
+INFO:root:✅ Уведомление отправлено: 5149875587
+INFO:root:✅ Уведомление отправлено: 5149875587
+INFO:root:✅ Уведомление отправлено: 5149875587
+INFO:aiogram.event:Update id=675810390 is handled. Duration 166 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 391122873
+INFO:aiogram.event:Update id=675810391 is handled. Duration 168 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810392 is handled. Duration 182 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810393 is handled. Duration 194 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810394 is handled. Duration 201 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810395 is handled. Duration 93 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810396 is handled. Duration 244 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 497125221
+INFO:aiogram.event:Update id=675810397 is handled. Duration 128 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 497125221
+INFO:aiogram.event:Update id=675810398 is handled. Duration 78 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810399 is handled. Duration 101 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 799743556
+INFO:aiogram.event:Update id=675810400 is handled. Duration 222 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810401 is handled. Duration 94 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810402 is handled. Duration 160 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810403 is handled. Duration 145 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1625742721
+INFO:aiogram.event:Update id=675810404 is handled. Duration 74 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810405 is handled. Duration 113 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810406 is handled. Duration 175 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 656708989
+INFO:root:✅ Уведомление отправлено: 1068610367
+INFO:aiogram.event:Update id=675810407 is handled. Duration 272 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810408 is handled. Duration 66 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810409 is handled. Duration 69 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810410 is handled. Duration 87 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810411 is handled. Duration 69 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810412 is handled. Duration 208 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 901579692
+INFO:root:✅ Уведомление отправлено: 1068610367
+INFO:aiogram.event:Update id=675810413 is not handled. Duration 3 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1964923597
+INFO:root:✅ Уведомление отправлено: 602877042
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1068610367
+INFO:aiogram.event:Update id=675810414 is handled. Duration 121 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1258042507
+INFO:root:✅ Уведомление отправлено: 1068610367
+INFO:root:✅ Уведомление отправлено: 1068610367
+INFO:aiogram.event:Update id=675810415 is handled. Duration 141 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1068610367
+INFO:aiogram.event:Update id=675810416 is handled. Duration 170 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1047269210
+INFO:aiogram.event:Update id=675810417 is handled. Duration 97 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5207204134
+INFO:aiogram.event:Update id=675810418 is handled. Duration 161 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810419 is handled. Duration 71 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810420 is handled. Duration 74 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 2120454155
+INFO:aiogram.event:Update id=675810421 is handled. Duration 228 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810422 is handled. Duration 74 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810423 is handled. Duration 69 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810424 is handled. Duration 73 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810425 is handled. Duration 81 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1052287497
+INFO:root:✅ Уведомление отправлено: 1927041704
+INFO:aiogram.event:Update id=675810426 is handled. Duration 128 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 890957542
+INFO:root:✅ Уведомление отправлено: 801658227
+INFO:root:✅ Уведомление отправлено: 890957542
+INFO:root:✅ Уведомление отправлено: 6949436197
+INFO:aiogram.event:Update id=675810427 is not handled. Duration 3 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810428 is handled. Duration 70 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810429 is handled. Duration 70 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1053502670
+INFO:root:✅ Уведомление отправлено: 801658227
+INFO:aiogram.event:Update id=675810430 is handled. Duration 169 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810431 is handled. Duration 88 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1008957352
+INFO:aiogram.event:Update id=675810432 is not handled. Duration 3 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1325352719
+INFO:root:✅ Уведомление отправлено: 1325352719
+INFO:root:✅ Уведомление отправлено: 1325352719
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 801658227
+INFO:root:✅ Уведомление отправлено: 1008957352
+INFO:root:✅ Уведомление отправлено: 1325352719
+INFO:aiogram.event:Update id=675810433 is handled. Duration 100 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1789864390
+INFO:aiogram.event:Update id=675810434 is handled. Duration 209 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810435 is not handled. Duration 3 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1008957352
+INFO:root:✅ Уведомление отправлено: 1687515081
+INFO:root:✅ Уведомление отправлено: 801658227
+INFO:root:✅ Уведомление отправлено: 1008957352
+INFO:aiogram.event:Update id=675810436 is handled. Duration 220 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810437 is handled. Duration 178 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1141015966
+INFO:aiogram.event:Update id=675810438 is handled. Duration 74 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 7861773371
+INFO:root:✅ Уведомление отправлено: 1052287497
+INFO:aiogram.event:Update id=675810439 is handled. Duration 151 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1500222898
+INFO:aiogram.event:Update id=675810440 is handled. Duration 80 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810441 is handled. Duration 86 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810442 is handled. Duration 71 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810443 is handled. Duration 216 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810444 is handled. Duration 96 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1000668724
+INFO:aiogram.event:Update id=675810445 is handled. Duration 97 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810446 is handled. Duration 167 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 7795337079
+INFO:root:✅ Уведомление отправлено: 7795337079
+INFO:root:✅ Уведомление отправлено: 1005666016
+INFO:root:✅ Уведомление отправлено: 7795337079
+INFO:aiogram.event:Update id=675810447 is handled. Duration 185 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810448 is handled. Duration 109 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810449 is handled. Duration 174 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810450 is handled. Duration 92 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810451 is handled. Duration 434 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 846687648
+INFO:aiogram.event:Update id=675810452 is handled. Duration 76 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 6772848872
+INFO:root:✅ Уведомление отправлено: 6772848872
+INFO:root:✅ Уведомление отправлено: 6772848872
+INFO:aiogram.event:Update id=675810453 is handled. Duration 190 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 436160941
+INFO:aiogram.event:Update id=675810454 is handled. Duration 133 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1916434987
+INFO:aiogram.event:Update id=675810455 is handled. Duration 68 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810456 is not handled. Duration 3 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810457 is handled. Duration 219 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810458 is handled. Duration 156 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1173370117
+INFO:root:✅ Уведомление отправлено: 7517249247
+INFO:aiogram.event:Update id=675810459 is handled. Duration 189 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810460 is handled. Duration 91 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1081099493
+INFO:aiogram.event:Update id=675810461 is handled. Duration 240 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1290039736
+INFO:root:✅ Уведомление отправлено: 1290039736
+INFO:aiogram.event:Update id=675810462 is handled. Duration 217 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810463 is handled. Duration 99 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1041868174
+INFO:root:✅ Уведомление отправлено: 1041868174
+INFO:aiogram.event:Update id=675810464 is handled. Duration 160 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810465 is not handled. Duration 6 ms by bot id=7650915723
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 1, bot id = 7650915723)
+INFO:aiogram.event:Update id=675810466 is handled. Duration 208 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810467 is handled. Duration 89 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810468 is handled. Duration 158 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810469 is handled. Duration 75 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810470 is handled. Duration 78 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 951164755
+INFO:aiogram.event:Update id=675810471 is handled. Duration 88 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810472 is handled. Duration 103 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1326278723
+INFO:root:✅ Уведомление отправлено: 2120454155
+INFO:root:✅ Уведомление отправлено: 951164755
+INFO:aiogram.event:Update id=675810473 is handled. Duration 69 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810474 is handled. Duration 89 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1326278723
+INFO:aiogram.event:Update id=675810475 is handled. Duration 98 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810476 is handled. Duration 136 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810477 is handled. Duration 104 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810478 is handled. Duration 85 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810479 is not handled. Duration 3 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5851184393
+INFO:root:✅ Уведомление отправлено: 5851184393
+INFO:root:✅ Уведомление отправлено: 1057459490
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 951164755
+INFO:aiogram.event:Update id=675810480 is handled. Duration 253 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1270556877
+INFO:aiogram.event:Update id=675810481 is handled. Duration 77 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 921281715
+INFO:aiogram.event:Update id=675810482 is handled. Duration 125 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 951164755
+INFO:root:✅ Уведомление отправлено: 1234386151
+INFO:root:✅ Уведомление отправлено: 1057459490
+INFO:aiogram.event:Update id=675810483 is handled. Duration 79 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810484 is handled. Duration 111 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810485 is handled. Duration 75 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810486 is handled. Duration 97 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810487 is handled. Duration 79 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810488 is handled. Duration 80 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810489 is handled. Duration 166 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810490 is handled. Duration 80 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1190980509
+INFO:aiogram.event:Update id=675810491 is handled. Duration 146 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1217784643
+INFO:root:✅ Уведомление отправлено: 7300694016
+INFO:root:✅ Уведомление отправлено: 1037782873
+INFO:root:✅ Уведомление отправлено: 1217784643
+INFO:root:✅ Уведомление отправлено: 1190980509
+INFO:aiogram.event:Update id=675810492 is handled. Duration 261 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1748870833
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1217784643
+INFO:aiogram.event:Update id=675810493 is handled. Duration 74 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810494 is not handled. Duration 3 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1080708579
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1190980509
+INFO:aiogram.event:Update id=675810495 is not handled. Duration 3 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810496 is handled. Duration 72 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5393792326
+INFO:aiogram.event:Update id=675810497 is handled. Duration 295 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810498 is handled. Duration 72 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810499 is handled. Duration 193 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810500 is handled. Duration 107 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810501 is handled. Duration 124 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5184501064
+INFO:aiogram.event:Update id=675810502 is handled. Duration 121 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1190980509
+INFO:aiogram.event:Update id=675810503 is handled. Duration 193 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1092907298
+INFO:aiogram.event:Update id=675810504 is handled. Duration 73 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810505 is handled. Duration 162 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810506 is not handled. Duration 3 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810507 is handled. Duration 83 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810508 is handled. Duration 112 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 7207161449
+INFO:root:✅ Уведомление отправлено: 6737751594
+INFO:aiogram.event:Update id=675810509 is handled. Duration 99 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1334601461
+INFO:root:✅ Уведомление отправлено: 5354092075
+INFO:root:✅ Уведомление отправлено: 5354092075
+INFO:root:✅ Уведомление отправлено: 1817223896
+INFO:root:✅ Уведомление отправлено: 5354092075
+INFO:root:✅ Уведомление отправлено: 1217784643
+INFO:aiogram.event:Update id=675810510 is handled. Duration 95 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810511 is handled. Duration 177 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810512 is handled. Duration 82 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810513 is handled. Duration 118 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810514 is handled. Duration 70 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810515 is handled. Duration 140 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810516 is handled. Duration 85 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 371262730
+INFO:root:✅ Уведомление отправлено: 7207161449
+INFO:aiogram.event:Update id=675810517 is handled. Duration 76 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810518 is handled. Duration 74 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810519 is handled. Duration 115 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810520 is handled. Duration 130 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810521 is handled. Duration 70 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 869223973
+INFO:aiogram.event:Update id=675810522 is handled. Duration 214 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1013894021
+INFO:root:✅ Уведомление отправлено: 1013894021
+INFO:root:✅ Уведомление отправлено: 1221393490
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 5106851604
+INFO:aiogram.event:Update id=675810523 is handled. Duration 82 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 7207161449
+INFO:aiogram.event:Update id=675810524 is handled. Duration 74 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5106851604
+INFO:root:✅ Уведомление отправлено: 5106851604
+INFO:root:✅ Уведомление отправлено: 686136660
+INFO:aiogram.event:Update id=675810525 is handled. Duration 234 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 6037584526
+INFO:aiogram.event:Update id=675810526 is handled. Duration 214 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810527 is handled. Duration 124 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810528 is handled. Duration 80 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810529 is handled. Duration 164 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1247489826
+INFO:aiogram.event:Update id=675810530 is handled. Duration 71 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810531 is handled. Duration 80 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1247489826
+INFO:root:✅ Уведомление отправлено: 6822689202
+INFO:root:✅ Уведомление отправлено: 6404896978
+INFO:aiogram.event:Update id=675810532 is handled. Duration 99 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5701477457
+INFO:root:✅ Уведомление отправлено: 5106851604
+INFO:aiogram.event:Update id=675810533 is handled. Duration 77 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810534 is handled. Duration 83 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810535 is handled. Duration 304 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 797420647
+INFO:aiogram.event:Update id=675810536 is handled. Duration 145 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810537 is handled. Duration 134 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810538 is handled. Duration 107 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 6141485648
+INFO:root:✅ Уведомление отправлено: 6535659674
+INFO:aiogram.event:Update id=675810539 is handled. Duration 87 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810540 is handled. Duration 76 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 6822689202
+INFO:aiogram.event:Update id=675810541 is handled. Duration 108 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810542 is handled. Duration 74 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810543 is not handled. Duration 3 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810544 is handled. Duration 104 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 6253099108
+INFO:root:✅ Уведомление отправлено: 1419243369
+INFO:aiogram.event:Update id=675810545 is handled. Duration 78 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810546 is handled. Duration 172 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810547 is not handled. Duration 3 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810548 is handled. Duration 169 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810549 is handled. Duration 79 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 6141485648
+INFO:aiogram.event:Update id=675810550 is handled. Duration 118 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810551 is not handled. Duration 3 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810552 is handled. Duration 100 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810553 is handled. Duration 188 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810554 is handled. Duration 151 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 6253099108
+INFO:root:✅ Уведомление отправлено: 1419243369
+INFO:root:✅ Уведомление отправлено: 6141485648
+INFO:root:✅ Уведомление отправлено: 982988695
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 6822689202
+INFO:root:✅ Уведомление отправлено: 2077335468
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1197603334
+INFO:root:✅ Уведомление отправлено: 628466287
+INFO:root:✅ Уведомление отправлено: 628466287
+INFO:aiogram.event:Update id=675810555 is handled. Duration 176 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1197603334
+INFO:aiogram.event:Update id=675810556 is handled. Duration 76 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 286724550
+INFO:root:✅ Уведомление отправлено: 6253099108
+INFO:aiogram.event:Update id=675810557 is handled. Duration 322 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810558 is handled. Duration 113 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810559 is handled. Duration 130 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1257627942
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 6141485648
+INFO:aiogram.event:Update id=675810560 is handled. Duration 79 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 686141961
+INFO:aiogram.event:Update id=675810561 is handled. Duration 87 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 686141961
+INFO:root:✅ Уведомление отправлено: 1197603334
+INFO:root:✅ Уведомление отправлено: 686141961
+INFO:aiogram.event:Update id=675810562 is handled. Duration 135 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810563 is handled. Duration 224 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1050124059
+INFO:aiogram.event:Update id=675810564 is handled. Duration 87 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 6822689202
+INFO:aiogram.event:Update id=675810565 is handled. Duration 133 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 827955140
+INFO:root:✅ Уведомление отправлено: 863216713
+INFO:aiogram.event:Update id=675810566 is handled. Duration 104 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810567 is handled. Duration 154 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810568 is handled. Duration 185 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 827955140
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 686141961
+INFO:aiogram.event:Update id=675810569 is handled. Duration 108 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810570 is handled. Duration 186 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 712368729
+INFO:root:✅ Уведомление отправлено: 712368729
+INFO:root:✅ Уведомление отправлено: 950381774
+INFO:aiogram.event:Update id=675810571 is handled. Duration 400 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 798560923
+INFO:root:✅ Уведомление отправлено: 1197603334
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramRetryAfter: Telegram server says - Flood control exceeded on method 'GetUpdates'. Retry in 5 seconds.
+Original description: Too Many Requests: retry after 5
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+WARNING:aiogram.dispatcher:Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramRetryAfter: Telegram server says - Flood control exceeded on method 'GetUpdates'. Retry in 5 seconds.
+Original description: Too Many Requests: retry after 5
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+WARNING:aiogram.dispatcher:Sleep for 1.381681 seconds and try again... (tryings = 1, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramRetryAfter: Telegram server says - Flood control exceeded on method 'GetUpdates'. Retry in 5 seconds.
+Original description: Too Many Requests: retry after 5
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+WARNING:aiogram.dispatcher:Sleep for 1.829351 seconds and try again... (tryings = 2, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramRetryAfter: Telegram server says - Flood control exceeded on method 'GetUpdates'. Retry in 5 seconds.
+Original description: Too Many Requests: retry after 5
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+WARNING:aiogram.dispatcher:Sleep for 2.383762 seconds and try again... (tryings = 3, bot id = 7650915723)
+ERROR:aiogram.dispatcher:Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway
+WARNING:aiogram.dispatcher:Sleep for 2.992181 seconds and try again... (tryings = 4, bot id = 7650915723)
+INFO:aiogram.dispatcher:Connection established (tryings = 5, bot id = 7650915723)
+INFO:aiogram.event:Update id=675810572 is handled. Duration 162 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810573 is handled. Duration 172 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 553823658
+INFO:aiogram.event:Update id=675810574 is handled. Duration 102 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1235784038
+INFO:aiogram.event:Update id=675810575 is handled. Duration 165 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 553823658
+INFO:root:✅ Уведомление отправлено: 811776057
+INFO:aiogram.event:Update id=675810576 is handled. Duration 186 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 5168473483
+INFO:root:✅ Уведомление отправлено: 811776057
+INFO:aiogram.event:Update id=675810577 is handled. Duration 157 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 553823658
+INFO:root:✅ Уведомление отправлено: 553823658
+INFO:root:✅ Уведомление отправлено: 5027650297
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 811776057
+INFO:aiogram.event:Update id=675810578 is handled. Duration 129 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 811776057
+INFO:aiogram.event:Update id=675810579 is handled. Duration 181 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1081537608
+INFO:aiogram.event:Update id=675810580 is handled. Duration 100 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810581 is handled. Duration 168 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 367421673
+INFO:aiogram.event:Update id=675810582 is handled. Duration 176 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810583 is handled. Duration 215 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810584 is handled. Duration 188 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 2072049231
+INFO:root:✅ Уведомление отправлено: 1361267316
+INFO:aiogram.event:Update id=675810585 is handled. Duration 108 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 865273569
+INFO:root:✅ Уведомление отправлено: 865273569
+INFO:aiogram.event:Update id=675810586 is handled. Duration 81 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810587 is handled. Duration 303 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 865273569
+INFO:root:✅ Уведомление отправлено: 969684491
+INFO:aiogram.event:Update id=675810588 is handled. Duration 173 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 756352924
+INFO:root:✅ Уведомление отправлено: 604610186
+INFO:aiogram.event:Update id=675810589 is handled. Duration 81 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 756352924
+INFO:root:✅ Уведомление отправлено: 604610186
+INFO:root:✅ Уведомление отправлено: 1079782649
+INFO:root:✅ Уведомление отправлено: 1079782649
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 865273569
+INFO:root:✅ Уведомление отправлено: 1079782649
+INFO:aiogram.event:Update id=675810590 is handled. Duration 155 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810591 is handled. Duration 188 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 865273569
+INFO:aiogram.event:Update id=675810592 is handled. Duration 170 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 969684491
+INFO:root:✅ Уведомление отправлено: 2079848303
+INFO:aiogram.event:Update id=675810593 is handled. Duration 122 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 604610186
+INFO:root:✅ Уведомление отправлено: 1656164355
+INFO:root:✅ Уведомление отправлено: 604610186
+INFO:aiogram.event:Update id=675810594 is handled. Duration 81 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1656164355
+INFO:root:✅ Уведомление отправлено: 1084162299
+INFO:aiogram.event:Update id=675810595 is handled. Duration 303 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810596 is handled. Duration 99 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 865273569
+INFO:aiogram.event:Update id=675810597 is handled. Duration 98 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 1656164355
+INFO:root:✅ Уведомление отправлено: 489863446
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 969684491
+INFO:aiogram.event:Update id=675810598 is handled. Duration 117 ms by bot id=7650915723
+INFO:root:✅ Уведомление отправлено: 969684491
+INFO:aiogram.event:Update id=675810599 is handled. Duration 87 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810600 is not handled. Duration 3 ms by bot id=7650915723
+INFO:root:⏰ Уведомление о долгом ожидании отправлено: 1656164355
+INFO:aiogram.event:Update id=675810601 is handled. Duration 134 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810602 is handled. Duration 83 ms by bot id=7650915723
+INFO:aiogram.event:Update id=675810603 is handled. Duration 80 ms by bot id=7650915723

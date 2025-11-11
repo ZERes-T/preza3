@@ -1,0 +1,135 @@
+body {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1e1e2f; /* тёмный фон */
+    color: #f5f6fa; /* почти белый текст */
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.queues-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.queue-column {
+    width: 250px;
+    background: #2c2f48;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease;
+}
+
+.queue-column:hover {
+    transform: translateY(-4px);
+}
+
+.queue-title {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #ffd369;
+    text-align: center;
+    margin-bottom: 16px;
+    letter-spacing: 0.5px;
+}
+
+.queue-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.queue-item {
+    background: linear-gradient(135deg, #3f4b62, #4e5c7b);
+    border-radius: 10px;
+    padding: 14px 10px;
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-size: 1.1em;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.05);
+    transition: background 0.3s ease;
+}
+
+.queue-item:hover {
+    background: linear-gradient(135deg, #4e5c7b, #5f6f91);
+}
+
+.position {
+    display: block;
+    font-size: 1.4em;
+    margin-bottom: 6px;
+    color: #ffffff;
+}
+
+.location {
+    font-size: 0.9em;
+    color: #dcdde1;
+}
+
+.empty {
+    color: #7f8fa6;
+    font-size: 1em;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* 📱 Адаптивность */
+@media (max-width: 1024px) {
+    .queue-column {
+        width: 200px;
+    }
+
+    .position {
+        font-size: 1.2em;
+    }
+}
+
+@media (max-width: 768px) {
+    .queue-column {
+        width: 180px;
+    }
+
+    .position {
+        font-size: 1.1em;
+    }
+
+    .queue-item {
+        font-size: 1em;
+        padding: 12px 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .queue-column {
+        width: 100%;
+    }
+
+    .queue-title {
+        font-size: 1em;
+    }
+
+    .queue-item {
+        font-size: 0.95em;
+        padding: 10px 6px;
+    }
+
+    .position {
+        font-size: 1em;
+    }
+
+    .location {
+        font-size: 0.8em;
+    }
+}

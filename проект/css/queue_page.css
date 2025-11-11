@@ -1,0 +1,348 @@
+.queue-ticket-page {
+    align-items: flex-start;
+    padding: clamp(32px, 6vw, 72px) clamp(16px, 5vw, 48px);
+}
+
+.queue-ticket-card {
+    display: grid;
+    gap: clamp(24px, 4vw, 36px);
+    position: relative;
+    overflow: hidden;
+}
+
+.ticket-header h1 {
+    margin-bottom: 12px;
+}
+
+.ticket-layout {
+    display: grid;
+    gap: clamp(24px, 4vw, 32px);
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .ticket-layout {
+        grid-template-columns: auto 1fr;
+    }
+}
+
+.ticket-visual {
+    display: grid;
+    gap: 16px;
+    justify-items: center;
+}
+
+.ticket-circle {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, rgba(31, 37, 67, 0.92), rgba(85, 64, 148, 0.78));
+    box-shadow: 0 28px 48px rgba(31, 37, 67, 0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#circleCanvas {
+    width: 220px;
+    height: 220px;
+    opacity: 0.8;
+}
+
+.number-display {
+    position: absolute;
+    font-size: clamp(2.4rem, 5vw, 3rem);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #f7f7ff;
+    text-shadow: 0 12px 28px rgba(11, 16, 48, 0.45);
+}
+
+.ticket-direction {
+    padding: 10px 20px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.22);
+    color: #1f2543;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    backdrop-filter: blur(12px);
+}
+
+.ticket-info {
+    display: grid;
+    gap: clamp(18px, 3vw, 28px);
+}
+
+.queue-meta {
+    display: grid;
+    gap: 6px;
+}
+
+.queue-position {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: rgba(31, 37, 67, 0.92);
+}
+
+.queue-summary {
+    color: rgba(31, 37, 67, 0.72);
+    font-weight: 500;
+}
+
+.queue-description {
+    color: rgba(31, 37, 67, 0.64);
+    line-height: 1.5;
+}
+
+.status-panel {
+    background: rgba(137, 165, 255, 0.16);
+    border: 1px solid rgba(137, 165, 255, 0.32);
+    border-radius: 22px;
+    padding: clamp(18px, 2.5vw, 26px);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.status-panel h2 {
+    margin: 0 0 8px;
+    color: #1f2543;
+    font-size: 1.35rem;
+}
+
+.status-text {
+    margin: 6px 0;
+    color: rgba(31, 37, 67, 0.72);
+    line-height: 1.45;
+}
+
+.notification-hint {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 22px;
+    padding: clamp(18px, 2.5vw, 24px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+}
+
+.notification-hint h3 {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.notification-hint .hint-status {
+    margin: 8px 0 0;
+    color: rgba(31, 37, 67, 0.72);
+}
+
+.ticket-actions {
+    align-items: stretch;
+}
+
+.inline-form {
+    display: flex;
+}
+
+.inline-form button {
+    width: 100%;
+}
+
+.ticket-actions .notify {
+    background: linear-gradient(135deg, rgba(137, 165, 255, 0.95), rgba(169, 122, 255, 0.95));
+    color: #1f2543;
+    border: 1px solid rgba(137, 165, 255, 0.55);
+}
+
+.ticket-actions .notify:hover {
+    box-shadow: 0 18px 36px rgba(137, 165, 255, 0.32);
+}
+
+.ticket-actions .leave {
+    background: linear-gradient(135deg, #ef4444, #f97316);
+    border: none;
+    box-shadow: 0 20px 36px rgba(249, 115, 22, 0.36);
+}
+
+.ticket-actions .leave:hover {
+    box-shadow: 0 22px 42px rgba(239, 68, 68, 0.36);
+}
+
+.notification-popup {
+    position: fixed;
+    right: clamp(18px, 4vw, 36px);
+    bottom: -420px;
+    width: min(360px, 90vw);
+    background: rgba(27, 32, 68, 0.92);
+    color: #f8f8ff;
+    padding: 22px 24px 26px;
+    border-radius: 22px;
+    box-shadow: 0 28px 48px rgba(18, 23, 56, 0.42);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(18px);
+    transition: bottom 0.35s ease, opacity 0.35s ease;
+    opacity: 0;
+    pointer-events: none;
+    z-index: 40;
+}
+
+.notification-popup.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.notification-popup h3 {
+    margin: 0 0 10px;
+}
+
+.notification-popup p {
+    margin: 0 0 14px;
+    color: rgba(235, 238, 255, 0.85);
+}
+
+.popup-buttons {
+    display: grid;
+    gap: 12px;
+}
+
+.popup-link,
+.popup-action {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 16px;
+    padding: 14px 18px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.popup-link {
+    background: rgba(137, 165, 255, 0.22);
+    color: #fdfcff;
+    border: 1px solid rgba(166, 180, 255, 0.5);
+}
+
+.popup-link:hover {
+    background: rgba(137, 165, 255, 0.38);
+}
+
+.popup-action {
+    border: none;
+    background: linear-gradient(135deg, #8ba5ff, #a97aff);
+    color: #10163a;
+    cursor: pointer;
+}
+
+.popup-action:hover {
+    box-shadow: 0 18px 32px rgba(137, 165, 255, 0.35);
+}
+
+.popup-info {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 18px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.popup-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    background: transparent;
+    border: none;
+    color: rgba(248, 249, 255, 0.85);
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+.popup-close:hover {
+    color: #fff;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(17, 20, 40, 0.6);
+    backdrop-filter: blur(4px);
+    justify-content: center;
+    align-items: center;
+    z-index: 45;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    background: rgba(255, 255, 255, 0.95);
+    padding: clamp(28px, 4vw, 36px);
+    border-radius: 24px;
+    box-shadow: 0 28px 52px rgba(17, 23, 56, 0.32);
+    text-align: center;
+    width: min(420px, 90vw);
+}
+
+.modal-content h2 {
+    margin-top: 0;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-top: 24px;
+}
+
+.confirm-btn,
+.cancel-btn {
+    border-radius: 16px;
+    padding: 14px 24px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    border: none;
+    cursor: pointer;
+}
+
+.confirm-btn {
+    background: linear-gradient(135deg, #ef4444, #f97316);
+    color: #fff;
+}
+
+.cancel-btn {
+    background: rgba(137, 165, 255, 0.16);
+    color: #1f2543;
+    border: 1px solid rgba(137, 165, 255, 0.45);
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 640px) {
+    .ticket-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .ticket-circle {
+        width: 190px;
+        height: 190px;
+    }
+
+    #circleCanvas {
+        width: 190px;
+        height: 190px;
+    }
+
+    .number-display {
+        font-size: 2.2rem;
+    }
+
+    .ticket-actions {
+        flex-direction: column;
+    }
+
+    .ticket-actions button {
+        width: 100%;
+    }
+}

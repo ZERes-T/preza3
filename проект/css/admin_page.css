@@ -1,0 +1,504 @@
+/* ===================================================================
+   Полный CSS для страницы администратора с выровненной версткой.
+   Убраны лишние flex-настройки, контейнер центрируется чисто через margin.
+   =================================================================== */
+
+/* === Общие настройки страницы === */
+body {
+    font-family: 'Inter', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1c1f2e, #2d3446);
+    color: #ecf0f1;
+    /* Убираем display:flex, чтобы страница не пыталась центрировать всё по вертикали */
+}
+
+/* === Контейнер админки === */
+.admin-container {
+    width: 95%;
+    max-width: 980px;
+    margin: 20px auto;                /* Центрирование по горизонтали и небольшой отступ сверху/снизу */
+    background: rgba(44, 62, 80, 0.95);
+    padding: 20px 24px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    box-sizing: border-box;
+}
+
+/* === Анимация снега на фоне === */
+.snow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.snowflake {
+    position: absolute;
+    top: -10px;
+    width: 4px;
+    height: 4px;
+    background: #fff;
+    border-radius: 50%;
+    opacity: 0.8;
+    pointer-events: none;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) translateX(0);
+    }
+    100% {
+        transform: translateY(100vh) translateX(calc(100vw - 50%));
+    }
+}
+
+/* === Заголовок и кнопка “Выйти” === */
+.admin-container header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.admin-container header h1 {
+    margin: 0;
+    font-size: 22px;
+    color: #ecf0f1;
+    font-weight: 700;
+}
+
+.logout-btn {
+    background: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.logout-btn:hover {
+    background: #c0392b;
+    transform: translateY(-1px);
+}
+
+/* === Кнопка “Очистить очередь” === */
+.clear-queue-btn {
+    background: #3498db;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+    margin-bottom: 20px;
+}
+
+.nav-link {
+    background: #f59e0b;
+    color: #1f2937;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    margin-right: auto;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.admin-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 12px 0;
+}
+
+.admin-nav .nav-link {
+    margin-right: 0;
+}
+
+.nav-link:hover {
+    background: #d97706;
+    transform: translateY(-1px);
+}
+
+.clear-queue-btn:hover {
+    background: #2980b9;
+    transform: scale(1.02);
+}
+
+/* === Сообщение об успехе/ошибке === */
+.admin-message {
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    text-align: center;
+    background-color: #444;
+    color: #fff;
+    font-size: 14px;
+}
+
+/* === Секция “Список пользователей” === */
+.users-section {
+    margin-bottom: 30px;
+}
+
+.users-section h2 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #ecf0f1;
+}
+
+/* === Таблица пользователей === */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: left;
+}
+
+thead {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+th,
+td {
+    padding: 12px 10px;
+    font-size: 14px;
+    color: #ecf0f1;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+tbody tr:nth-child(odd) {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+tbody tr:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+td:last-child {
+    text-align: right;
+}
+
+/* === Кнопки “Просмотр/Редактирование” внутри таблицы === */
+table td button,
+.edit-btn {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: #ecf0f1;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+    transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+table td button:hover,
+.edit-btn:hover {
+    background: linear-gradient(135deg, #2980b9, #1f648e);
+    transform: scale(1.03);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+table td button:active,
+.edit-btn:active {
+    transform: scale(1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* === Секция “Добавить нового пользователя” === */
+.add-user-section {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.add-user-section h2 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #ecf0f1;
+}
+
+/* === Форма добавления пользователя === */
+.add-user-form {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+/* Каждый блок “лейбл + поле” */
+.add-user-form .form-group {
+    width: 100%;
+    margin-bottom: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.add-user-form .form-group-inline {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+/* Лейблы к полям */
+.add-user-form label {
+    font-size: 14px;
+    color: #bdc3c7;
+    margin-bottom: 6px;
+    display: block;
+}
+
+/* Поля ввода (input) и селект */
+.add-user-form input,
+.add-user-form select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    border: 1px solid #34495e;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #ecf0f1;
+    background: rgba(255, 255, 255, 0.05);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.add-user-form input:focus,
+.custom-select select:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 4px rgba(52, 152, 219, 0.4);
+}
+
+/* === Кастомный селект === */
+.custom-select {
+    position: relative;
+}
+
+.custom-select select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'%3E%3Cpath fill='%23bdc3c7' d='M2 0L0 2h4z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 10px;
+    cursor: pointer;
+    line-height: 1.2;
+}
+
+.custom-select select:hover {
+    border-color: #3498db;
+}
+
+.custom-select select option {
+    color: #000;
+    background-color: #fff;
+}
+
+/* === Кнопка “Создать пользователя” === */
+.create-btn {
+    width: 100%;
+    background: #2ecc71;
+    color: #fff;
+    padding: 10px 0;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+    margin-top: 10px;
+}
+
+.create-btn:hover {
+    background: #27ae60;
+    transform: scale(1.02);
+}
+
+.create-btn:active {
+    transform: scale(1);
+}
+
+/* === Общие стили для любых кнопок === */
+button {
+    background: #3498db;
+    color: #fff;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background: #2980b9;
+    transform: scale(1.02);
+}
+
+button:active {
+    transform: scale(1);
+}
+
+/* Отдельные отступы для кнопок внутри таблицы */
+table td button {
+    margin: 2px 0;
+}
+
+/* === Медиа-запросы для адаптивности === */
+@media (max-width: 768px) {
+    .admin-container {
+        padding: 16px 20px;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .logout-btn,
+    .clear-queue-btn {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+
+    table th,
+    table td {
+        font-size: 13px;
+        padding: 10px 8px;
+    }
+
+    .edit-btn,
+    table td button {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    .add-user-form input,
+    .custom-select select {
+        font-size: 13px;
+        padding: 6px 8px;
+    }
+
+    .create-btn {
+        font-size: 14px;
+        padding: 8px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    table th,
+    table td {
+        font-size: 12px;
+        padding: 8px 6px;
+    }
+
+    .edit-btn,
+    table td button {
+        font-size: 11px;
+        padding: 5px 8px;
+    }
+
+    .add-user-form input,
+    .custom-select select {
+        font-size: 12px;
+        padding: 5px 6px;
+    }
+
+    .create-btn {
+        font-size: 13px;
+        padding: 6px 0;
+    }
+}
+
+/* === Стилизация полос прокрутки === */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1c1f2e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #888;
+}
+
+.role-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: rgba(79, 70, 229, 0.2);
+    color: #c7d2fe;
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+.role-hints {
+    margin-top: 36px;
+    background: rgba(17, 24, 39, 0.65);
+    border-radius: 12px;
+    padding: 20px 22px;
+    border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+.role-hints h2 {
+    margin-top: 0;
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #e0e7ff;
+}
+
+.role-hints ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 12px;
+}
+
+.role-hints li {
+    font-size: 14px;
+    line-height: 1.5;
+    background: rgba(55, 65, 81, 0.55);
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(147, 197, 253, 0.2);
+}
+
+.role-hints strong {
+    display: block;
+    font-weight: 600;
+    color: #c7d2fe;
+    margin-bottom: 4px;
+}

@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram Queue Bot
+After=network.target
+
+[Service]
+Type=simple
+User=deff
+WorkingDirectory=/var/www/html/bot
+ExecStart=/usr/bin/python3 bot.py
+Restart=on-failure
+Environment="PYTHONUNBUFFERED=1"
+
+[Install]
+WantedBy=multi-user.target
+

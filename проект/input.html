@@ -1,0 +1,18 @@
+<input type="text" id="snils" placeholder="000(000)000-00" maxlength="14" minlength="14">
+
+<script>
+
+var input = document.getElementById('snils');
+input.oninput = function() {
+    var str = document.getElementById('snils');
+    if (str.value.length > 3) {
+        document.getElementById('snils').value =  str.value.substring(0, 3) + '(' + str.value.substring(3, 14).replace(/^[(]/g,'');
+		if (str.value.length > 7) {
+			document.getElementById('snils').value =  str.value.substring(0, 7) + ')' + str.value.substring(7, 14).replace(/^[)]/g,'');
+				if (str.value.length > 11) {
+				document.getElementById('snils').value =  str.value.substring(0, 11) + '-' + str.value.substring(11, 14).replace(/-/g,'');
+			}
+		}
+    }
+}
+</script>

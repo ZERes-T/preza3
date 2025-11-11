@@ -1,0 +1,418 @@
+/* === Основные стили === */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1e1f26;
+    color: #fff;
+}
+
+h1, h2, h3, h4, p {
+    margin: 0;
+    padding: 0;
+}
+
+/* === Layout === */
+.page-layout {
+    display: flex;
+    height: 100vh;
+}
+
+/* === Левая панель === */
+.queue-panel {
+    width: 25%;
+    background-color: #f3f3f3;
+    padding: 20px;
+    color: #000;
+    overflow-y: auto;
+    border-right: 1px solid #ccc;
+}
+
+.queue-panel h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.queue-select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.queue-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.queue-table th,
+.queue-table td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    font-size: 14px;
+    text-align: left;
+}
+
+.queue-table tbody tr {
+    background-color: #888;
+    color: #fff;
+}
+
+.queue-table button {
+    padding: 5px 12px;
+    font-size: 13px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    margin: 2px 0;
+}
+
+.queue-table button:first-child {
+    background-color: #fff;
+    color: #000;
+}
+
+.queue-table button:last-child {
+    background-color: #8b3ff3;
+    color: white;
+}
+
+/* === Центральная панель === */
+.worker-container {
+    flex: 1;
+    background-color: #1f2a39;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    overflow-y: auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.select-queue-btn {
+    background-color: #007bff;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.logout-btn {
+    background-color: #dc3545;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.location-container {
+    background-color: #2c3e50;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.location-container p {
+    margin: 5px 0;
+}
+
+.location-container button {
+    margin-top: 10px;
+    background-color: #6c757d;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+#queue-count {
+    font-size: 20px;
+    margin: 20px 0 10px;
+}
+
+#worker-status {
+    font-weight: bold;
+}
+
+#toggle-status {
+    background-color: white;
+    color: #000;
+    border: none;
+    margin: 15px 0;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.queue-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.queue-actions button {
+    background-color: #fff;
+    color: #000;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#call-btn[disabled] {
+    background-color: #555;
+    color: #ccc;
+    cursor: not-allowed;
+}
+
+/* === Правая панель === */
+.right-panel {
+    width: 22%;
+    background-color: #e2e2e2;
+    color: #000;
+    padding: 20px;
+    border-left: 1px solid #ccc;
+}
+
+.right-panel h2 {
+    margin-bottom: 15px;
+}
+
+.stat-block {
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.activity-log h3 {
+    margin-top: 0;
+    font-size: 16px;
+}
+
+.activity-log ul {
+    list-style-type: none;
+    padding-left: 0;
+    font-size: 14px;
+}
+
+/* === Модальные окна === */
+.modal {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    display: none;
+    background-color: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modal-content {
+    background-color: #fff;
+    color: #000;
+    padding: 30px;
+    border-radius: 12px;
+    width: 400px;
+    max-width: 90%;
+    text-align: center;
+}
+
+.modal-content input,
+.modal-content select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.modal-content button {
+    margin: 10px 5px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.modal-content button:first-of-type {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.modal-content button:last-of-type {
+    background-color: #6c757d;
+    color: #fff;
+}
+
+/* === Scrollbar === */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* === Адаптивность === */
+@media (max-width: 1024px) {
+    .page-layout {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .queue-panel,
+    .right-panel {
+        width: 100%;
+        border: none;
+        box-shadow: none;
+    }
+
+    .worker-container {
+        padding: 20px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .queue-actions button,
+    #toggle-status,
+    .select-queue-btn,
+    .logout-btn {
+        width: 100%;
+    }
+
+    .modal-content {
+        width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+    .queue-table th,
+    .queue-table td {
+        font-size: 13px;
+        padding: 6px;
+    }
+
+    .queue-table button {
+        font-size: 12px;
+        padding: 4px 8px;
+    }
+
+    .modal-content input,
+    .modal-content select {
+        font-size: 14px;
+    }
+}
+
+.visitor-info {
+    background-color: #2e3d54;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    animation: fadeIn 0.3s ease-out;
+    color: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.visitor-info:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+.visitor-info .visitor-number,
+.visitor-info .visitor-name,
+.visitor-info .visitor-phone {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.client-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.client-actions button {
+    background-color: #ffffff;
+    color: #000;
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.client-actions button:hover {
+    background-color: #dddddd;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.btn-red {
+    background-color: #dc3545 !important;
+    color: white !important;
+}
+.btn-red:hover {
+    background-color: #c82333 !important;
+}
+
+.btn-green {
+    background-color: #28a745 !important;
+    color: white !important;
+}
+.btn-green:hover {
+    background-color: #218838 !important;
+}
+
